@@ -1,4 +1,4 @@
-package UD5PUNTO2;
+package UD5A;
 
 import java.util.Scanner;
 

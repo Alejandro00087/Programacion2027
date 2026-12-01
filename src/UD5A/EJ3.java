@@ -1,4 +1,4 @@
-package UD5PUNTO2;
+package UD5A;
 
 public class EJ3 {
     public static void main(String[] args) {

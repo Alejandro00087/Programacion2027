@@ -1,6 +1,4 @@
-package UD5PUNTO2;
-
-import java.util.Scanner;
+package UD5A;
 
 public class EJ1 {
     public static void main(String[] args) {
