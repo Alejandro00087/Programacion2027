@@ -2,7 +2,7 @@ package UD5A.B;
 
 import java.util.Scanner;
 
-public class Ejercicio07 {
+public class EJ7 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         sc.useLocale(java.util.Locale.US);

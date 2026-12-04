@@ -2,7 +2,7 @@ package UD5A.B;
 
 import java.util.Scanner;
 
-public class Ejercicio10 {
+public class EJ10 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.print("Introduce una frase: ");

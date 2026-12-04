@@ -2,7 +2,7 @@ package UD5A.B;
 
 import java.util.Scanner;
 
-public class Ejercicio15 {
+public class EJ15 {
     public static void main(String[] args) throws InterruptedException {
         Scanner sc = new Scanner(System.in);
         System.out.print("Introduce una hora en formato (HH:MM:SS): ");
